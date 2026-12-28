@@ -13,7 +13,7 @@ android {
   compileSdk { version = release(37) { minorApiLevel = 0 } }
 
   defaultConfig {
-    applicationId = "com.aistudio.qrcattlegoatfarm.krmtvp"
+    applicationId = "com.aistudio.qrcattlegoatfarm.krutvg"
     minSdk = 24
     targetSdk = 37
     versionCode = 1
