@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">QR Cattle Goat Farm</string>
+    <string name="home_greeting">Assalam-o-Alaikum, Farmer</string>
+    <string name="home_subtitle">Healthy herd, strong harvest</string>
+    <string name="home_credit">Made by Ouzaim Ali Rana</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_ai_doctor">AI Doctor</string>
+    <string name="nav_sale_purchase">Sale Purchase</string>
+    <string name="nav_feed_chart">Feed Chart</string>
+    <string name="nav_vaccination">Vaccination</string>
+    <string name="desc_ai_doctor">Ask in Urdu &amp; English</string>
+    <string name="desc_sale_purchase">Buy &amp; sell livestock</string>
+    <string name="desc_feed_chart">Daily ration guide</string>
+    <string name="desc_vaccination">Vaccine schedule &amp; logs</string>
+    <string name="sell_animal_cta">Sell Animal</string>
+    <string name="ai_firebase_notice">Sample offline responses — AI Doctor requires Firebase AI Logic to connect to live Gemini answers.</string>
+    <string name="ai_placeholder_hint">Ask about fever, FMD, milk drop, deworming…</string>
+    <string name="call_label">Call</string>
+    <string name="whatsapp_label">WhatsApp</string>
+    <string name="back_content_desc">Back</string>
+    <string name="hero_cow_content_desc">Healthy Sahiwal cow standing in green farm pasture</string>
+    <string name="farm_logo_content_desc">QR Cattle Goat Farm Logo</string>
+    <string name="send_message_content_desc">Send message</string>
+    <string name="clear_chat_content_desc">New chat</string>
+    <string name="add_vaccine_cta">Add Record</string>
+    <string name="reset_filter_label">All</string>
+    <string name="no_animals_title">Abhi koi janwar sale ke liye available nahi hai</string>
+    <string name="no_animals_tip">Tap + Sell Animal to add your first livestock listing.</string>
+    <string name="contact_us_title">Contact Us</string>
+    <string name="contact_call_now">Call Now</string>
+    <string name="contact_whatsapp">WhatsApp</string>
+    <string name="contact_facebook">Facebook Page</string>
+    <string name="contact_instagram">Instagram</string>
+    <string name="contact_tiktok">TikTok</string>
+    <string name="contact_x_twitter">X (Twitter)</string>
+    <string name="contact_phone_display">03272543424</string>
+</resources>

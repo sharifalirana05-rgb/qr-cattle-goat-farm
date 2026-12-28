@@ -1,0 +1,6 @@
+{
+  "name": "QR Cattle Goat Farm",
+  "description": "Livestock farming companion for Pakistan featuring an Urdu/English AI Doctor, Cattle & Goat Sale Purchase marketplace, Feed Chart, and Vaccination tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
