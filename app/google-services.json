@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "374535746783",
+    "project_id": "qr-cattle-goat-farm",
+    "storage_bucket": "qr-cattle-goat-farm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:374535746783:android:c0744b84a731819d69a56a",
+        "android_client_info": {
+          "package_name": "com.qrcattle.farm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDO7xaaeu2t9aT_X0OV3p-aCaiO8B71i2s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
