@@ -47,7 +47,7 @@ import com.example.ui.theme.TikTokBlack
 import com.example.ui.theme.WhatsAppGreen
 import com.example.ui.theme.XTwitterBlack
 
-private const val FARM_PHONE = "03272543424"
+private const val FARM_PHONE = "03272543423"
 private const val FACEBOOK_URL = "https://www.facebook.com/profile.php?id=61595221406229"
 private const val INSTAGRAM_URL = "https://www.instagram.com/qrcattlegoatfarmingmilk"
 private const val TIKTOK_URL = "https://www.tiktok.com/@qrcattlegoatfarm"
