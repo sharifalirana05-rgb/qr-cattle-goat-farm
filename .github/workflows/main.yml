@@ -16,7 +16,7 @@ jobs:
       - name: Build debug APK
         run: |
           keytool -genkeypair -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
-          keytool -list -v -keystore debug.keystore| tr ':' ' '| sed 's/./& /g'| tr '0123456789ABCDEF' 'GHIJKLMNOPQRSTUV'
+                    keytool -exportcert -alias androiddebugkey -keystore debug.keystore -storepass android | openssl x509 -inform DER -fingerprint -sha1 -noout
           if [ -f ./gradlew ]; then
             chmod +x ./gradlew
             ./gradlew assembleDebug
