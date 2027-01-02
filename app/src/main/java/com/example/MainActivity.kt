@@ -1,4 +1,6 @@
 package com.example
+import com.example.ui.screens.LoginScreen
+import com.google.firebase.auth.FirebaseAuth
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -48,7 +50,9 @@ class MainActivity : ComponentActivity() {
                 val farmViewModel: FarmViewModel = viewModel(
                     factory = FarmViewModel.Factory(farmRepository, aiRepository),
                 )
-                QrFarmApp(viewModel = farmViewModel)
+                var signedIn by remember { mutableStateOf(FirebaseAuth.getInstance().currentUser != null) }
+if (!signedIn) { LoginScreen { signedIn = true } } else {QrFarmApp(viewModel = farmViewModel)
+}
             }
         }
     }
